@@ -11,3 +11,10 @@ Welcome to the my-first-Repository wiki!
 + Maintainability
 + Security.
 + Portability.
+
+#### According to Deming, "The difficulty of defining software quality ist to translate future needs of the user onto measurable characteristics".[3] The Consortium for IT Software Development (CISQ) have a 4 point quality model of "What's" to be achieved:
++ Reliability.
++ Efficiency.
++ Security.
++ Maintainability.
+***
