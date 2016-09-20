@@ -11,4 +11,3 @@ Welcome to the my-first-Repository wiki!
 + Maintainability
 + Security.
 + Portability.
-***
